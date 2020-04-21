@@ -20,6 +20,7 @@ variable "*website*"
 | tags |  | non | site de tags ajouté dans la log |
 
 ## Exemple
+```yaml
 website:
   - url: https://www.journaldugeek.com/
 
@@ -32,3 +33,4 @@ website:
     search: mention-legales
     tags:
       - gouv
+```
